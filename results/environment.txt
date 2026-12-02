@@ -1,0 +1,13 @@
+date:            2026-12-01 00:43:44 +0500
+os:              Windows-11-10.0.26300-SP0
+cpu model:       13th Gen Intel(R) Core(TM) i7-13620H
+ram:             15.6 GB
+cpu:             Intel64 Family 6 Model 186 Stepping 2, GenuineIntel
+logical cpus:    16
+python:          3.13.12
+locust:          2.47.0
+target:          target.py on http://127.0.0.1:8000 (same machine as Locust)
+load levels:     [50, 100, 150, 200, 300] users
+ramp:            10 s (spawn rate = users / 10)
+steady duration: 60 s per level, stats reset after ramp
+data volume:     none - the target is stateless, responses ~40 bytes
